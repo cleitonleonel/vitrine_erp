@@ -1,0 +1,13 @@
+import './components/loader.js';
+import './components/navbar.js';
+import './components/hero.js';
+import './components/sobre.js';
+import './components/funcionalidades.js';
+import './components/beneficios.js';
+import './components/demonstracao.js';
+import './components/depoimentos.js';
+import './components/faq.js';
+import './components/contato.js';
+import './components/footer.js';
+import './components/whatsapp.js';
+import './script.js';

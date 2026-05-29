@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeLinux 7.0 - Emulador de Terminal Interativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/terminal.css">
+</head>
+<body>
+    <div class="monitor-frame">
+        <div class="screen-glass">
+            <div class="crt-scanlines"></div>
+            <div class="crt-glow"></div>
+            <div class="terminal-container" id="terminal-container">
+                <tui-view-login></tui-view-login>
+                <tui-view-workspace></tui-view-workspace>
+            </div>
+        </div>
+    </div>
+    <div class="web-guidance-container">
+        <h1>MeLinux 7.0 - Terminal Interativo</h1>
+        <p>Esta é uma simulação de alta fidelidade baseada na TUI real do ERP. Você pode operar a aplicação <strong>100% pelo teclado</strong>.</p>
+        <div class="shortcut-list">
+            <span class="shortcut"><strong>Setas Direcionais (← → ↑ ↓)</strong>: Navegação de Menus e Listas</span>
+            <span class="shortcut"><strong>TAB / Shift + TAB</strong>: Troca de Campos (Login e Caixa)</span>
+            <span class="shortcut"><strong>ENTER</strong>: Entrar / Confirmar / Adicionar Item</span>
+            <span class="shortcut"><strong>ESC</strong>: Cancelar / Fechar Janelas / Sair</span>
+            <span class="shortcut"><strong>ALT + ENTER</strong>: Maximizar / Restaurar Tela no Navegador</span>
+        </div>
+        <div style="display: flex; gap: 20px; align-items: center; margin-top: 15px;">
+            <a href="../index.html" class="back-link">← Voltar para Landing Page Comercial</a>
+            <button id="btn-toggle-fullscreen" style="background: linear-gradient(135deg, var(--terminal-light-cyan) 0%, #a855f7 100%); border: none; color: #000; font-family: 'Outfit', sans-serif; font-size: 0.8rem; font-weight: 800; padding: 8px 16px; border-radius: 6px; cursor: pointer; transition: transform 0.2s, opacity 0.2s;">[ALT + ENTER] Maximizar Tela</button>
+        </div>
+    </div>
+    <script type="module" src="../js/tui-components.js"></script>
+</body>
+</html>
